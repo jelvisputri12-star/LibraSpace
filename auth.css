@@ -1,0 +1,167 @@
+/* Tema pink-putih, disamakan dengan tampilan aplikasi perpustakaan */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(160deg, #fff5f8 0%, #fdeef3 100%);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    border-radius: 20px;
+    border: 2px solid #fbd7e4;
+    box-shadow: 0 15px 35px rgba(216, 27, 96, 0.12);
+    overflow: hidden;
+    animation: muncul 0.5s ease;
+}
+
+.auth-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px 12px;
+    color: #a91f58;
+}
+.auth-brand img { display: block; width: 38px; height: 38px; }
+.auth-brand strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: -.4px; text-align: left; }
+.auth-brand span {
+    display: block;
+    margin-top: 4px;
+    color: #9a7e8b;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.35px;
+    text-align: left;
+}
+
+@keyframes muncul {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: none; }
+}
+
+.auth-header {
+    background: linear-gradient(135deg, #ad1457, #e91e63 60%, #ff4081);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 30px 24px;
+}
+
+.auth-ikon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 12px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+.auth-ikon img { display: block; width: 36px; height: 36px; filter: brightness(0) invert(1); }
+
+.auth-header h2 { margin: 0; font-size: 22px; font-weight: 700; }
+.auth-header p  { margin: 6px 0 0; font-size: 13px; opacity: 0.9; }
+
+.auth-body { padding: 28px 30px 30px; }
+
+.form-group { margin-bottom: 18px; }
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ad1457;
+}
+
+.form-group label i { margin-right: 5px; color: #e91e63; }
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #fce4ec;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #4a3038;
+    background-color: #fff9fb;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-group input::placeholder { color: #d9a5bf; }
+
+.form-group input:focus {
+    border-color: #e91e63;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(233, 30, 99, 0.12);
+}
+
+.pw-wrap { position: relative; }
+.pw-wrap input { padding-right: 46px; }
+
+.toggle {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 0;
+    background: none;
+    color: #ad1457;
+    cursor: pointer;
+    padding: 8px 10px;
+    opacity: 0.7;
+}
+.toggle:hover { opacity: 1; }
+
+.meter {
+    height: 5px;
+    background: #fce4ec;
+    border-radius: 5px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+.meter span { display: block; height: 100%; width: 0; transition: 0.3s; }
+.hint { color: #8a6270; font-size: 12px; }
+
+.btn {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ad1457, #e91e63);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(233, 30, 99, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(233, 30, 99, 0.4);
+}
+
+.alert {
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+.alert.error   { background: #ffebee; color: #c62828; border: 1px solid #ffcdd2; }
+.alert.success { background: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9; }
+
+.foot { text-align: center; margin: 22px 0 0; font-size: 13px; color: #8a6270; }
+.foot a { color: #e91e63; font-weight: bold; text-decoration: none; }
+.foot a:hover { text-decoration: underline; }

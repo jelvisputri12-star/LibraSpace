@@ -1,0 +1,32 @@
+
+# Dependencies
+/vendor/
+
+# Downloaded Excel and data files
+*.xlsx
+*.xls
+*.csv
+
+# Temporary and cache files
+*.tmp
+*.temp
+*.log
+*.cache
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
+
+
+# Uploaded photos and personal files
+/uploads/*
+!/uploads/.gitkeep
