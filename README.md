@@ -46,8 +46,8 @@ LibraSpace provides a centralized platform for managing library members, book co
 
 ## Project Status
 
-Personal Web Development Project.
+Academic Web Development Project.
 
 ## Developer
 
-Developed as a personal/academic web development project.
+Developed by Jelviska Azania Putri as a academic web development project.
