@@ -50,8 +50,8 @@ LibraSpace menyediakan platform terpusat untuk mengelola anggota perpustakaan, k
 
 ## Status Proyek
 
-Proyek pengembangan web pribadi.
+Proyek pengembangan web akademik.
 
 ## Pengembang
+Dikembangkan oleh Jelviska Azania Putri sebagai proyek pengembangan web akademik.
 
-Dikembangkan sebagai proyek pengembangan web pribadi dan akademik.
